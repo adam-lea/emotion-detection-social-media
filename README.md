@@ -83,13 +83,6 @@ Fine-tuning DistilRoBERTa substantially improves performance across most emotion
 
 ---
 
-## Training Curves
-
-![Training Curves](plots/training_curves.png)
-
-Training and validation loss curves were monitored throughout fine-tuning alongside the validation Micro F1 score to evaluate convergence and generalisation performance.
-
----
 
 ## Repository Structure
 
